@@ -1,0 +1,49 @@
+{
+ "sky": {
+  "morning": {
+   "file": "sky/morning.jpg",
+   "id": "rustig_koppie_puresky",
+   "sunAz": 3.752117007168278,
+   "sunEl": 0.49394181369917645,
+   "url": "https://polyhaven.com/a/rustig_koppie_puresky",
+   "author": "Greg Zaal, Jarod Guest"
+  },
+  "noon": {
+   "file": "sky/noon.jpg",
+   "id": "kloofendal_48d_partly_cloudy_puresky",
+   "sunAz": 3.739845160865193,
+   "sunEl": 0.8375535101855601,
+   "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+   "author": "Greg Zaal, Jarod Guest"
+  },
+  "sunset": {
+   "file": "sky/sunset.jpg",
+   "id": "qwantani_sunset_puresky",
+   "sunAz": 3.770524776622906,
+   "sunEl": 0.10737865515199488,
+   "url": "https://polyhaven.com/a/qwantani_sunset_puresky",
+   "author": "Greg Zaal, Jarod Guest"
+  }
+ },
+ "textures": {
+  "grass": {
+   "file": "tex/grass_color.jpg",
+   "id": "Grass004",
+   "url": "https://ambientcg.com/view?id=Grass004",
+   "licence": "CC0"
+  },
+  "rock": {
+   "file": "tex/rock_color.jpg",
+   "id": "Rock030",
+   "url": "https://ambientcg.com/view?id=Rock030",
+   "licence": "CC0"
+  },
+  "sand": {
+   "file": "tex/sand_color.jpg",
+   "id": "Ground054",
+   "url": "https://ambientcg.com/view?id=Ground054",
+   "licence": "CC0"
+  }
+ },
+ "water_normal": "own work (CC0)"
+}
