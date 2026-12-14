@@ -1,0 +1,55 @@
+{
+ "topic": "Stasiun Bogor",
+ "slug": "stasiun-bogor",
+ "source": "Wikimedia Commons",
+ "photos": [
+  {
+   "file": "Plaza Stasiun Bogor Malam.jpg",
+   "title": "Plaza Stasiun Bogor Malam",
+   "author": "Irvan Cahyo N",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Plaza_Stasiun_Bogor_Malam.jpg",
+   "w": 4032,
+   "h": 3024,
+   "local": "plaza-stasiun-bogor-malam-ed49bc.jpg"
+  },
+  {
+   "file": "Gedung Timur Stasiun Bogor Malam.jpg",
+   "title": "Gedung Timur Stasiun Bogor Malam",
+   "author": "Irvan Cahyo N",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gedung_Timur_Stasiun_Bogor_Malam.jpg",
+   "w": 4032,
+   "h": 3024,
+   "local": "gedung-timur-stasiun-bogor-malam-22b4d7.jpg"
+  },
+  {
+   "file": "Bogor Station Platform 2022 02.jpg",
+   "title": "Bogor Station Platform 2022 02",
+   "author": "Afrogindahood",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bogor_Station_Platform_2022_02.jpg",
+   "w": 3670,
+   "h": 2752,
+   "local": "bogor-station-platform-2022-02-b2bb43.jpg"
+  },
+  {
+   "file": "Bogor Station Platform 2022 01.jpg",
+   "title": "Bogor Station Platform 2022 01",
+   "author": "Afrogindahood",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bogor_Station_Platform_2022_01.jpg",
+   "w": 3707,
+   "h": 2780,
+   "local": "bogor-station-platform-2022-01-c1a7f2.jpg"
+  }
+ ]
+}

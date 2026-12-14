@@ -1,0 +1,43 @@
+{
+ "topic": "Istana Bogor",
+ "slug": "istana-bogor",
+ "source": "Wikimedia Commons",
+ "photos": [
+  {
+   "file": "Istana Bogor Wikinusantara 2024.jpg",
+   "title": "Istana Bogor Wikinusantara 2024",
+   "author": "Nafisathallah",
+   "licence": "CC BY 4.0",
+   "licence_code": "cc-by-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Istana_Bogor_Wikinusantara_2024.jpg",
+   "w": 5184,
+   "h": 2912,
+   "local": "istana-bogor-wikinusantara-2024-9ebde5.jpg"
+  },
+  {
+   "file": "Istana Kepresidenan Bogor (Photos by Apri DAV).jpg",
+   "title": "Istana Kepresidenan Bogor (Photos by Apri DAV)",
+   "author": "Apri DAV",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Istana_Kepresidenan_Bogor_(Photos_by_Apri_DAV).jpg",
+   "w": 4160,
+   "h": 3120,
+   "local": "istana-kepresidenan-bogor-photos-by-apri-dav-5e73c4.jpg"
+  },
+  {
+   "file": "Istana presiden di Bogor.jpg",
+   "title": "Istana presiden di Bogor",
+   "author": "Nafisathallah",
+   "licence": "CC BY 4.0",
+   "licence_code": "cc-by-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Istana_presiden_di_Bogor.jpg",
+   "w": 5184,
+   "h": 2912,
+   "local": "istana-presiden-di-bogor-fe2dd5.jpg"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "topic": "Observatorium Bosscha",
+ "slug": "bosscha",
+ "source": "Wikimedia Commons",
+ "photos": [
+  {
+   "file": "Panoramic blue hour photography of Koepel Dome at Bosscha Observatory 02.jpg",
+   "title": "Panoramic blue hour photography of Koepel Dome at Bosscha Observatory 02",
+   "author": "Sulthon.Araska",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panoramic_blue_hour_photography_of_Koepel_Dome_at_Bosscha_Observatory_02.jpg",
+   "w": 4096,
+   "h": 1459,
+   "local": "panoramic-blue-hour-photography-of-koepel-dome-a-f389a7.jpg"
+  },
+  {
+   "file": "Bosscha 001.JPG",
+   "title": "Bosscha 001",
+   "author": "Azmie Kasmy",
+   "licence": "CC BY-SA 3.0",
+   "licence_code": "cc-by-sa-3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bosscha_001.JPG",
+   "w": 2048,
+   "h": 1536,
+   "local": "bosscha-001-5caa09.jpg"
+  }
+ ]
+}

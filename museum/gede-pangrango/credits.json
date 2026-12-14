@@ -1,0 +1,31 @@
+{
+ "topic": "Gunung Gede Pangrango",
+ "slug": "gede-pangrango",
+ "source": "Wikimedia Commons",
+ "photos": [
+  {
+   "file": "Mount Gede-Pangrango Aerial.jpg",
+   "title": "Mount Gede-Pangrango Aerial",
+   "author": "Afrogindahood",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Gede-Pangrango_Aerial.jpg",
+   "w": 3772,
+   "h": 2122,
+   "local": "mount-gede-pangrango-aerial-218303.jpg"
+  },
+  {
+   "file": "Pangrango, West Java.jpg",
+   "title": "Pangrango, West Java",
+   "author": "Afrogindahood",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pangrango,_West_Java.jpg",
+   "w": 4000,
+   "h": 3000,
+   "local": "pangrango-west-java-350adb.jpg"
+  }
+ ]
+}

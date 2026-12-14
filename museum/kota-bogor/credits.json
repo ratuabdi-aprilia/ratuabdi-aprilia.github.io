@@ -1,0 +1,31 @@
+{
+ "topic": "Kota Bogor",
+ "slug": "kota-bogor",
+ "source": "Wikimedia Commons",
+ "photos": [
+  {
+   "file": "Tugu Kujang, the landmark of the rain city; Bogor.jpg",
+   "title": "Tugu Kujang, the landmark of the rain city; Bogor",
+   "author": "Disundarideket",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tugu_Kujang,_the_landmark_of_the_rain_city;_Bogor.jpg",
+   "w": 4003,
+   "h": 3001,
+   "local": "tugu-kujang-the-landmark-of-the-rain-city-bogor-437d02.jpg"
+  },
+  {
+   "file": "\"Kolam Astrid\" in Bogor Botanical Garden.jpg",
+   "title": "\"Kolam Astrid\" in Bogor Botanical Garden",
+   "author": "Apri DAV",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%22Kolam_Astrid%22_in_Bogor_Botanical_Garden.jpg",
+   "w": 1600,
+   "h": 900,
+   "local": "kolam-astrid-in-bogor-botanical-garden-6cda72.jpg"
+  }
+ ]
+}

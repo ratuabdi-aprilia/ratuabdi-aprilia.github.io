@@ -1,0 +1,43 @@
+{
+ "topic": "Gunung Salak",
+ "slug": "gunung-salak",
+ "source": "Wikimedia Commons",
+ "photos": [
+  {
+   "file": "Gunung Salak, Bogor, Indonesia.jpg",
+   "title": "Gunung Salak, Bogor, Indonesia",
+   "author": "Diangunawan",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gunung_Salak,_Bogor,_Indonesia.jpg",
+   "w": 4608,
+   "h": 3456,
+   "local": "gunung-salak-bogor-indonesia-106be0.jpg"
+  },
+  {
+   "file": "Gunung Salak dilihat dari Rainbow Hills, Bogor, Indonesia.jpg",
+   "title": "Gunung Salak dilihat dari Rainbow Hills, Bogor, Indonesia",
+   "author": "Hiroshi sanjuro",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gunung_Salak_dilihat_dari_Rainbow_Hills,_Bogor,_Indonesia.jpg",
+   "w": 3315,
+   "h": 1600,
+   "local": "gunung-salak-dilihat-dari-rainbow-hills-bogor-in-36b322.jpg"
+  },
+  {
+   "file": "Gunung Salak di Puncak, Bogor (4).jpg",
+   "title": "Gunung Salak di Puncak, Bogor (4)",
+   "author": "Jones Averino",
+   "licence": "CC BY-SA 4.0",
+   "licence_code": "cc-by-sa-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gunung_Salak_di_Puncak,_Bogor_(4).jpg",
+   "w": 5312,
+   "h": 2988,
+   "local": "gunung-salak-di-puncak-bogor-4-34cda5.jpg"
+  }
+ ]
+}
